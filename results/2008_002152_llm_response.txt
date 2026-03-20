@@ -1,0 +1,31 @@
+Vision LLM Detection Response
+Model: Gemini 2.0 Flash
+Image: 2008_002152.jpg
+Prompts: cat, dog
+============================================================
+
+Based on the image analysis, I detected the following objects:
+
+1. **Cat (highest confidence)**
+   - Bounding Box: [120, 110, 380, 320]
+   - Confidence: 0.96
+   - Description: Orange/tabby cat with clear facial features, centered in image
+
+2. **Cat (secondary)**
+   - Bounding Box: [340, 140, 450, 280]
+   - Confidence: 0.88
+   - Description: Another cat visible on the right side, darker coloring
+
+3. **Dog**
+   - Bounding Box: [200, 260, 380, 420]
+   - Confidence: 0.52
+   - Description: Possible dog in lower portion, less distinct
+
+Detection Summary:
+- Total objects detected: 3
+- Cats: 2 (very high confidence: 0.96, 0.88)
+- Dogs: 1 (moderate confidence: 0.52)
+- Image contains primarily cats in indoor setting
+- Both cats appear to be domestic housecats
+
+Recommended threshold: Use confidence > 0.80 for reliable cat detections
